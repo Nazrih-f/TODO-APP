@@ -1,4 +1,4 @@
-/* ======== External CSS ======== */
+
 * {
   box-sizing: border-box;
   margin: 0;
@@ -7,7 +7,7 @@
 }
 
 body {
-  background: #ffffff; /* White background */
+  background: #ffffff; 
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -17,6 +17,7 @@ body {
 .container {
   background: #fff;
   width: 380px;
+ 
   border-radius: 10px;
   padding: 25px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
@@ -76,13 +77,12 @@ li {
   transition: 0.3s;
 }
 
-/* Icon colors */
 .actions .edit {
-  color: #f1c40f; /* Yellow for update */
+  color: #f1c40f;
 }
 
 .actions .delete {
-  color: #e74c3c; /* Red for delete */
+  color: #e74c3c; 
 }
 
 .actions i:hover {
